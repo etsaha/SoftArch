@@ -1,3 +1,2 @@
 # Documentation
-
-This is the documentation root for the software architecture analysis.
+This directory contains documents related to software architecture analysis.
